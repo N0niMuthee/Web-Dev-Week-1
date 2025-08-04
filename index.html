@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Week 1 Assignment for HTML5 and Web Accessibility course">
+    <meta name="keywords" content="HTML5, Semantic HTML, Web Accessibility, SEO">
+    <meta name="author" content="Your Name">
+    <title>Week 1 Assignment - Semantic HTML</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header role="banner">
+        <h1>Welcome to My Website</h1>
+        <nav role="navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#Experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main role="main">
+        <article id="about">
+            <h2>About Me</h2>
+            <section>
+                <h3>My Passions</h3>
+                <p>Founded my interest in tech in 2020, we've been dedicated to creating accessible web content.Technology fuels my curiosity and creativity,<br> driving me to continuously learn, build, and innovate in the ever evolving digital world</p>
+            </section>
+            <section>
+                <h3>My skills</h3>
+                <p> HTML <br> CSS <br> Java</p>
+            </section>
+        </article>
+
+        <article id="Experience">
+            <h2>My Projects</h2>
+            <section>
+                <h3>Vivis Website</h3>
+                <p>I create semantic, accessible websites using modern HTML5 standards.As a passionate creator in the ever-evolving tech landscape,<br> I Have crafted this platform to blend cutting-edge functionality with sleek design. Whether its through intuitive user experiences, clean code, or visually striking interfaces, VIVIS embodies my commitment to pushing digital boundaries. Explore, engage, and lets build the future together.</p>
+            </section>
+            <section>
+                <h3>Accessibility Audits</h3>
+                <p>I review MY website for WCAG compliance and suggest improvements.</p>
+            </section>
+        </article>
+
+        <aside role="complementary">
+            <h2>Did You Know?</h2>
+            <p>Website makes your business run smothly?.</p>
+        </aside>
+    </main>
+
+    <footer role="contentinfo" id="contact">
+        <h2>Contact Us</h2>
+        <address>
+            Email: <a href="mailto:contact@example.com">contact@example.com</a><br>
+            Phone: <a href="tel:+1234567890">(123) 456-7890</a>
+                   <a href="about-us.html">About</a>
+        </address>
+        <p>&copy; 2025. Maureen. All rights reserved.</p>
+    </footer>
+</body>
+</html>
